@@ -42,8 +42,8 @@ void print_all(const char * const format, ...)
 				printf("%s%d", separator, va_arg(list, int));
 				break;
 		}
-		i++;
 		separator = ", ";
+		i++;
 	}
 	va_end(list);
 	printf("\n");
