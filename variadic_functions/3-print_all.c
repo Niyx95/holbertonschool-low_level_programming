@@ -43,6 +43,7 @@ void print_all(const char * const format, ...)
 				break;
 		}
 		i++;
+		separator = ", ";
 	}
 	va_end(list);
 	printf("\n");
