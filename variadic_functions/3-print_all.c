@@ -20,12 +20,13 @@ void print_all(const char * const format, ...)
 
 	i = 0;
 	separator = "";
-	while (format[i] != '\0' && format != NULL)
+	while (format != NULL && format[i] != '\0')
 	{
 		switch (format[i])
 		{
 			case 'c':
 				printf("%s%c", separator, va_arg(list, int));
+				separator = ", ";
 				break;
 			case 's':
 				s = va_arg(list, char *);
@@ -34,15 +35,17 @@ void print_all(const char * const format, ...)
 					s = "(nil)";
 				}
 				printf("%s%s", separator, s);
+				separator = ", ";
 				break;
 			case 'f':
 				printf("%s%f", separator, va_arg(list, double));
+				separator = ", ";
 				break;
 			case 'i':
 				printf("%s%d", separator, va_arg(list, int));
+				separator = ", ";
 				break;
 		}
-		separator = ", ";
 		i++;
 	}
 	va_end(list);
