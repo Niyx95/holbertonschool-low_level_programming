@@ -36,6 +36,5 @@ int main(int argc, char *argv[])
 		i++;
 	}
 	printf("%d\n", total);
-	printf("\n");
 	return (0);
 }
