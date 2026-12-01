@@ -19,12 +19,11 @@ size_t print_list(const list_t *h)
 		}
 		else
 		{
-			printf("[%d]", h->len);
-			printf("%.*s\n", h->len, h->str);
+			printf("[%d] ", h->len);
+			printf("%s\n", h->str);
 		}
 		i++;
 		h = h->next;
 	}
-	printf("\n");
 	return (i);
 }
