@@ -1,12 +1,19 @@
-#include <stddef.h>
 #ifndef LISTS_H
 #define LISTS_H
-
+#include <stddef.h>
+/**
+ * struct list_s - struct for a linked list
+ * @str: string of node
+ * @len: len of str
+ * @next: pointer to next node
+ *
+ * Description: this struct define a linked list.
+ */
 typedef struct list_s
 {
-    char *str;
-    unsigned int len;
-    struct list_s *next;
+	char *str;
+	unsigned int len;
+	struct list_s *next;
 } list_t;
 
 
