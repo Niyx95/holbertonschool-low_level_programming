@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <stddef.h>
 /**
- * list_len: get len of the list
+ * list_len -  get the len of the linked list
  * @h: list_t reference: list to print
  *
  * Return: size_t
