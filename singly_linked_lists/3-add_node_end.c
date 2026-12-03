@@ -31,7 +31,8 @@ int string_len(const char *str)
 list_t *add_node_end(list_t **head, const char *str)
 {
 	list_t *new_node, *tmp;
-	char *chr, i;
+	char *chr;
+	unsigned int i;
 
 	new_node = malloc(sizeof(list_t));
 	if (head == NULL || str == NULL)
@@ -55,7 +56,7 @@ list_t *add_node_end(list_t **head, const char *str)
 
 	if (*head == NULL)
 	{
-		new_node = *head;
+		*head = new_node;
 		return (new_node);
 	}
 	tmp = *head;
