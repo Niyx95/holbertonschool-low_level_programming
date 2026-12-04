@@ -1,6 +1,5 @@
 # Author: Nikolas Dagai
 # Holberton School Australia
-**---------------------------**
 
 ## Overview
 This file contains a detailed report about valgrind errors, warning and leaks.
