@@ -15,4 +15,6 @@
 - **fixes**
 - a possible fix is passing a value greater then 0 to the function so we dont  return NULL, we alocate memory and we solve it like this.
 
-- test the NULL: after every call to nums[] we could check if the its null, if so we return and we dont cause a segmentation fault.
+- test the NULL: after every call to nums[] we could check if the its null, if so we return and we dont cause a segmentation fault.'
+
+- n validation: we could create a block of code that validates n. 'n' needs to be positive to run the function.
