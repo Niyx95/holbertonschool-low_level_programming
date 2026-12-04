@@ -1,4 +1,24 @@
-## Overview
-This directory contains a detailed report about analyze C programs that contain memory leaks, invalid accesses, aliasing issues and crashes. This directorty is provided by Holberton Australia School. 
+# AI Memory Visualizer + Valgrind Tracer — Programs Bundle
 
+This bundle contains the C programs used in the laboratory project.
 
+## Build
+
+```bash
+cd programs
+make
+```
+
+## Run
+
+```bash
+./stack_example
+./heap_example
+./aliasing_example
+./crash_example
+```
+
+## Notes
+
+- Binaries are built with debug symbols (`-g`) for easier analysis.
+- One program is expected to crash (`crash_example`).
