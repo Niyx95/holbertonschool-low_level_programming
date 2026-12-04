@@ -2,7 +2,7 @@
 # Holberton Shool Australia 
 
 ## AI memory Visualizer and Valgrind Tracer
-**----------------------------------------**
+
 ## Overview
 - This README contains a detailed report about small C programs that intentionally ontains memory leaks, invalid accesses, aliasing issues and crashes. All C programs are compiler flags.
 
