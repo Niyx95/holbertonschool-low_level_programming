@@ -9,9 +9,9 @@
  */
 void free_dlistint(dlistint_t *head)
 {
-	if (head == NULL)
+	if (!head)
 	{
-		free(head);
+		return;
 	}
 	while (head->next != NULL)
 	{
