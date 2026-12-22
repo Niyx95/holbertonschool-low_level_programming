@@ -18,6 +18,7 @@ void hash_table_print(const hash_table_t *ht)
 
 	i = 0;
 
+	printf("{");
 	while (i < ht->size)
 	{
 		current = ht->array[i];
@@ -28,11 +29,11 @@ void hash_table_print(const hash_table_t *ht)
 			{
 				printf(", ");
 			}
-			printf("%s : %s", current->key, current->value);
+			printf("'%s' : '%s'", current->key, current->value);
 			current = current->next;
 			first = 0;
 		}
 		i++;
 	}
-	printf("\n");
+	printf("}\n");
 }
