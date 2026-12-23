@@ -12,7 +12,7 @@
 	*/
 ssize_t read_textfile(const char *filename, size_t letters)
 {
-	ssize_t rd;
+	ssize_t rd, wr;
 	int fd;
 	char *_buf;
 
@@ -41,7 +41,11 @@ ssize_t read_textfile(const char *filename, size_t letters)
 		close(fd);
 		return (0);
 	}
-	write(1, _buf, rd);
+	wr = write(1, _buf, rd);
+	if (wr == -1 || wr != rd)
+	{
+		return (0);
+	}
 	close(fd);
 	free(_buf);
 	return (rd);
