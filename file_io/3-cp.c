@@ -68,7 +68,7 @@ void copy_to_file(int fd_src, int fd_dest, char *file_from, char *file_to)
 		bytes_wr = write(fd_dest, _buf, bytes_rd);
 		if (bytes_wr == -1 || bytes_wr != bytes_rd)
 		{
-			dprintf(STDERR_FILENO, "Error: Can`t read from file %s\n", file_from);
+			dprintf(STDERR_FILENO, "Error: Can`t write to %s\n", file_from);
 			close(fd_src);
 			close(fd_dest);
 			exit(98);
@@ -76,7 +76,7 @@ void copy_to_file(int fd_src, int fd_dest, char *file_from, char *file_to)
 	}
 	if (bytes_rd == -1)
 	{
-		dprintf(STDERR_FILENO, "read from file %s\n", file_to);
+		dprintf(STDERR_FILENO, "Error: Can`t read from file %s\n", file_to);
 		close(fd_src);
 		close(fd_dest);
 		exit(98);
