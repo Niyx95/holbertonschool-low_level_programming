@@ -25,3 +25,6 @@ This directory contains all task for doubly linked list provided by Holberton As
 
 ### 7-insert_dnodeint.c
 - insert a new node to a specific index of the linked list.
+
+### 8-delete_dnodeint.c
+- freeing and delete all nodes of our doubly linked list.
