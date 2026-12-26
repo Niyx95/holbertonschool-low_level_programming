@@ -15,7 +15,7 @@ int delete_dnodeint_at_index(dlistint_t **head, unsigned int index)
 	current = *head;
 	i = 0;
 
-	if (!head || !current || !index)
+	if (!head || !current)
 	{
 		return (-1);
 	}
