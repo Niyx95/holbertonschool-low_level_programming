@@ -8,8 +8,7 @@
 int _atoi(char *s)
 {
 	int i;
-	int symbol;
-	int result;
+	long unsigned int symbol, result;
 	int seen;
 
 	i = 0;
